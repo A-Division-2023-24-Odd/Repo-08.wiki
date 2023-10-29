@@ -1,5 +1,5 @@
 # NEED STATEMENT :
-
+To Develop an archery bot  to revolutionarize the sport of archery by providing advanced automation and precision. This archery bot should offer features such as automated target detection, angle adjustment and overall proficiency in archery.
 
 ## 1.1 QUESTION AND ANSWER: 
    
